@@ -1,96 +1,27 @@
-<h1 align="center">Hey 👋 I'm Imad</h1>
+# ~/imad_
 
-<p align="center">
-AI Software Engineer • Building AI Agents, Computer Vision & Intelligent Systems
-</p>
+```console
+$ whoami
+Imad Charradi · AI software engineer
+Morocco → Xi'an, China
 
-<p align="center">
-🇲🇦 Morocco • M.Sc. AI Student • Always building something new
-</p>
+$ cat now.txt
+M.Sc. AI @ Xidian University
+ex AI agent engineer, e-commerce automation · Hangzhou
+open to opportunities
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/imad-charradi">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
-  </a>
-  <a href="mailto:charradiimad7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail">
-  </a>
-</p>
+$ ls ./built
+therealchina.net/  honest reviews of 580+ Chinese universities · live
+traffic-vision/    vehicle detection, tracking, violations · PyTorch + YOLO
+agent-platform/    multi-agent e-commerce automation · LLMs + n8n
 
----
+$ cat stack.txt
+Python · TypeScript · PyTorch · OpenCV · Django · n8n · Docker · PostgreSQL
 
-## 👨‍💻 About Me
+$ cat interests.txt
+distributed AI systems · LLM engineering & MLOps · self-hosted AI infra
 
-I'm passionate about building software that feels intelligent.
-
-Whether that's an AI agent capable of automating complex workflows, a computer vision model understanding live video, or a backend system that ties everything together, I enjoy taking ideas from prototype to production.
-
-I recently completed my Computer Science degree at China Jiliang University and will be pursuing an M.Sc. in Artificial Intelligence while continuing to build AI-powered software.
-
----
-
-## 🚀 What I'm Working On
-
-- 🤖 AI Agents
-- 🧠 Multi-Agent Systems
-- 📚 Retrieval-Augmented Generation (RAG)
-- 👁️ Computer Vision
-- ⚡ Backend Systems
-- 🔄 Workflow Automation
-- ☁️ Self-hosted AI Infrastructure
-
----
-
-## 🛠 Tech I Enjoy
-
-```text
-Python • Java • JavaScript • TypeScript
-
-PyTorch • OpenCV • YOLO • Scikit-learn
-
-Django • REST APIs • n8n • Docker • Linux
-
-PostgreSQL • MySQL • Git • AWS S3
+$ open ./links
 ```
 
----
-
-## 📌 Featured Projects
-
-🚗 **Traffic Analysis & Vehicle Detection**
-
-Real-time vehicle detection, tracking and traffic violation analysis using YOLO and OpenCV.
-
----
-
-🤖 **AI Agent Platform**
-
-Production AI agents capable of generating images, videos and content while orchestrating complex workflows.
-
----
-
-⚙️ **Predictive Maintenance**
-
-Machine learning pipeline predicting industrial equipment failures using sensor data.
-
----
-
-🎙️ **Voice Assistant**
-
-Raspberry Pi assistant capable of mood detection through computer vision.
-
----
-
-## 🌱 Currently Learning
-
-- LLM Engineering
-- MLOps
-- Distributed AI Systems
-- Reinforcement Learning
-- High-performance backend architectures
-
----
-
-## 📈 Contribution Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=damitheswitch&theme=github-dark)
+[damitheswitch.github.io](https://damitheswitch.github.io) · [linkedin](https://www.linkedin.com/in/imad-charradi/) · [x](https://x.com/MARCN3334) · [cv](https://damitheswitch.github.io/Imad_Charradi_CV.pdf) · [email](mailto:charradiimad7@gmail.com)
