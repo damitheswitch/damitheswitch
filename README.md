@@ -2,26 +2,31 @@
 
 ```console
 $ whoami
-Imad Charradi · AI software engineer
-Morocco → Xi'an, China
+Imad Charradi · AI Researcher
+Morocco -> Xi'an, China
 
 $ cat now.txt
-M.Sc. AI @ Xidian University
-ex AI agent engineer, e-commerce automation · Hangzhou
-open to opportunities
+M.Sc. Artificial Intelligence @ Xidian University
+AI for biology · aging research · multi-agent LLM systems
+Co-founder @ AIRMN (100+ Moroccan AI researchers & builders)
+
+$ ls ./research
+methylaudit/        hidden DNA methylation array reuse in epigenetic clocks (Genome Biology sub.)
+drugage-benchmark/  study-split C. elegans lifespan ML benchmarks (Research Square)
+collective-memory/  memory-constrained LLM group decisions (Accepted @ AAAI TrustAgent Workshop)
+
+$ ls ./open-science
+jump-senescence-audit/        preregistered Cell Painting senescence audit (JUMP + PERISCOPE)
+liver-mrna-nuclear-retention/ spatial transcriptomics mRNA localization benchmark (Xenium + HiVis)
+china-universities-dataset/   582 Chinese universities + ShanghaiRanking 2026 (1,200+ downloads)
 
 $ ls ./built
-therealchina.net/  honest reviews of 580+ Chinese universities · live
-traffic-vision/    vehicle detection, tracking, violations · PyTorch + YOLO
-agent-platform/    multi-agent e-commerce automation · LLMs + n8n
-
-$ cat stack.txt
-Python · TypeScript · PyTorch · OpenCV · Django · n8n · Docker · PostgreSQL
-
-$ cat interests.txt
-distributed AI systems · LLM engineering & MLOps · self-hosted AI infra
-
-$ open ./links
+therealchina.net/   live reviews platform for 580+ Chinese universities
+airmn/              AI Research Moroccan Network community & paper collaborations
 ```
 
-[damitheswitch.github.io](https://damitheswitch.github.io) · [linkedin](https://www.linkedin.com/in/imad-charradi/) · [x](https://x.com/MARCN3334) · [cv](https://damitheswitch.github.io/Imad_Charradi_CV.pdf) · [email](mailto:charradiimad7@gmail.com)
+**Interactive Demos (Hugging Face Spaces):**
+[Collective Memory Studio](https://huggingface.co/spaces/AIRMN-1/collective-memory-demo) · [DrugAge Explorer](https://huggingface.co/spaces/DAMIcn/drugage-explorer) · [MethylAudit Explorer](https://huggingface.co/spaces/DAMIcn/methylaudit-explorer)
+
+**Links:**
+[damitheswitch.github.io](https://damitheswitch.github.io) · [huggingface](https://huggingface.co/DAMIcn) · [kaggle](https://www.kaggle.com/imadcharradi) · [linkedin](https://www.linkedin.com/in/imad-charradi/) · [x](https://x.com/MARCN3334) · [cv](https://damitheswitch.github.io/Imad_Charradi_CV.pdf) · [email](mailto:charradiimad7@gmail.com)
